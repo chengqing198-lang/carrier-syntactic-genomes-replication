@@ -1,0 +1,37 @@
+{
+  "title": "Fixed-window syntactic genomes separate editorial punctuation and oral dictation from cross-carrier conservation across two millennia",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-12-29",
+  "creators": [
+    {
+      "name": "Wang, Chenchen",
+      "affiliation": "University of Chinese Academy of Sciences, Beijing 100049, China",
+      "orcid": "0009-0005-4884-3861"
+    }
+  ],
+  "description": "A sentence can change length long after its author has finished writing. Where several copies survive, how much of their apparent difference depends on the placement of stops? We compared 940 textual realizations in 671 clusters across English and Chinese traditions spanning more than two millennia. We call the frequencies of adjacent grammatical categories in a text its syntactic genome. We counted these transitions within sentences and again in fixed windows of 64 words or 96 Han characters. In 21 aligned English books, fixed windows with spelling normalization reduced mean Jensen–Shannon divergence between editions by 0.00526 nats (95% confidence interval 0.00329 to 0.00761). In 22 Chinese passage comparisons, divergence fell by 65.84%. Fifteen comparisons involved the Laozi, and the evidence weakened when each of seven families counted once. In a nested partition, authors or textual families accounted for 32.8% of fixed-window variation. Individual copies added 0.2% after work identity entered the partition. Across 79 nonfiction works, Henry James gained 11.21 words per sentence relative to ten peers after he began dictating to a typist. The estimate describes one career. Among scientific articles, two versions of the same paper remained closer than different papers of contrasting lengths at equal reading depth. A change in sentence length calls for evidence about both the edition and the writer’s career. Companion Paper 1 is available at https://doi.org/10.5281/zenodo.25738555.",
+  "keywords": [
+    "textual transmission",
+    "sentence boundaries",
+    "stylometry",
+    "oral dictation",
+    "historical linguistics",
+    "computational humanities"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25738555",
+      "scheme": "doi",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://github.com/chengqing198-lang/carrier-syntactic-genomes-replication",
+      "scheme": "url",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
