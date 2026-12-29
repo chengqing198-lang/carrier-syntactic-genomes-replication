@@ -1,0 +1,1930 @@
+{
+  "n": 940,
+  "n_outer": 671,
+  "by_period": {
+    "Short": 100,
+    "Long": 100,
+    "career": 79,
+    "E3": 78,
+    "E2": 73,
+    "Z3": 59,
+    "E1": 55,
+    "Z2": 55,
+    "Journal": 54,
+    "TeX": 54,
+    "PG3": 51,
+    "PG2": 38,
+    "Z1": 37,
+    "Z4b": 25,
+    "Z4a": 23,
+    "Early": 21,
+    "Reset": 21,
+    "PG1": 17
+  },
+  "by_panel": {
+    "P1B": 312,
+    "P4B": 200,
+    "P2B": 199,
+    "P4A": 108,
+    "P3": 79,
+    "P1A": 42
+  },
+  "pairs": {
+    "P4B": 100,
+    "P4A": 54,
+    "P2A": 22,
+    "P1A": 21
+  },
+  "first_print": 1477,
+  "latest_article": "2022-10-01",
+  "certificate": {
+    "inputs": {
+      "Edition_inventory.csv": [
+        354,
+        "1a45cdea56253e503a54273be1a5b23dcb4c1764baaffcd22e01ca71267ba599"
+      ],
+      "index.jsonl.gz": [
+        100824,
+        "f6ab6e082fc198dbc9d42f02c45915303bed52f81d4d93f656f9ca9f43acc05f"
+      ],
+      "fulltext_arxiv_pmc_pairs.jsonl.gz": [
+        281,
+        "b3731cee245192175ccb8456ac5af94e6fdcdf66743a83932b0f31546ffba6ff"
+      ],
+      "common_journal_biorxiv_pmc_panel.jsonl.gz": [
+        1140,
+        "46696c6cfbedf7fb7ebe85bf809862a10f715027620b3ce407b565d81814a44f"
+      ]
+    },
+    "n_lit": 354,
+    "n_papers": 102245,
+    "unique_paper_keys": 203022,
+    "candidate_paper_keys": 562,
+    "witnesses": 940,
+    "intersection": {
+      "literary_ids": [],
+      "literary_titles": [],
+      "body_hash": [],
+      "paper_ids_dois_pre": []
+    },
+    "counts": {
+      "literary_ids": 0,
+      "literary_titles": 0,
+      "body_hash": 0,
+      "paper_ids_dois_pre": 0
+    },
+    "manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b",
+    "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified."
+  },
+  "loaco": {
+    "classes": [
+      "E1",
+      "E2",
+      "E3",
+      "Early",
+      "Journal",
+      "Long",
+      "PG1",
+      "PG2",
+      "PG3",
+      "Reset",
+      "Short",
+      "TeX",
+      "Z1",
+      "Z2",
+      "Z3",
+      "Z4a",
+      "Z4b",
+      "career"
+    ],
+    "clusters": 671,
+    "hashes": [
+      "87a20e1d869acb039f6ef0745399c13be2be9490b0ccd8fed8ae5b60a70e96d8",
+      "87a20e1d869acb039f6ef0745399c13be2be9490b0ccd8fed8ae5b60a70e96d8"
+    ],
+    "decision_drift": 0,
+    "probability_drift": 0,
+    "inner_folds": 4,
+    "temperatures": [
+      0.025,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6,
+      3.2
+    ],
+    "models": [
+      0.05,
+      0.5,
+      5.0,
+      "equal",
+      "sent_len_mean",
+      "punct",
+      "slots4_6",
+      "slots19_20",
+      "slots11_13"
+    ],
+    "bootstrap": 10000
+  },
+  "slides": {
+    "Fig1_Print_Typesetting_and_CrossCarrier_Pairs_Editable.pptx": {
+      "width_mm": 159.2,
+      "text_runs": 77,
+      "pictures": 0
+    },
+    "Fig2_Chinese_Carriers_and_Global_Decoupling_Editable.pptx": {
+      "width_mm": 159.2,
+      "text_runs": 100,
+      "pictures": 0
+    }
+  },
+  "perturbation_means": {
+    "II": {
+      "en": 0.04145553835542302,
+      "zh": 0.0655188120940109
+    },
+    "I": {
+      "en": 0.014863562516828112,
+      "zh": 0.023989931478061888
+    },
+    "F": {
+      "en": 0.0,
+      "zh": 0.0
+    }
+  },
+  "limitations": [
+    "Period proxies do not document physical layout. Modern transcription rights remain unverified.",
+    "Career breaks are descriptive. Format lengths do not identify a universal enforced cap.",
+    "Overlap concerns listed identifiers and normalized titles. Pair rows reuse textual families.",
+    "arXiv versus PMC combines revision with typesetting. Original historical punctuation is not observed independently."
+  ],
+  "rights_screen": {
+    "CC-BY": 308,
+    "CC0": 227,
+    "PD-US": 206,
+    "separate editorial layer": 199
+  },
+  "europe_pmc_tests": [
+    {
+      "n": 29,
+      "metric": "II-I",
+      "drop": 0.006877919936267,
+      "p": 9.999900001e-06,
+      "extreme": 0,
+      "draws": 100000
+    },
+    {
+      "n": 29,
+      "metric": "II-F",
+      "drop": 0.005271842789883,
+      "p": 1.9999800002e-05,
+      "extreme": 1,
+      "draws": 100000
+    },
+    {
+      "n": 29,
+      "metric": "II-D512",
+      "drop": -0.050368605796008,
+      "p": 0.000209997900021,
+      "extreme": 20,
+      "draws": 100000
+    }
+  ],
+  "quarter_centuries": [
+    {
+      "quarter_start": 1475,
+      "n": 10,
+      "first": 1477,
+      "last": 1499,
+      "mean_per_1000": 11.750929765521812
+    },
+    {
+      "quarter_start": 1500,
+      "n": 5,
+      "first": 1500,
+      "last": 1520,
+      "mean_per_1000": 16.79415532775603
+    },
+    {
+      "quarter_start": 1525,
+      "n": 26,
+      "first": 1525,
+      "last": 1548,
+      "mean_per_1000": 26.363220581638693
+    },
+    {
+      "quarter_start": 1550,
+      "n": 19,
+      "first": 1550,
+      "last": 1573,
+      "mean_per_1000": 29.1818670533222
+    },
+    {
+      "quarter_start": 1575,
+      "n": 21,
+      "first": 1575,
+      "last": 1597,
+      "mean_per_1000": 26.66832919752589
+    },
+    {
+      "quarter_start": 1600,
+      "n": 42,
+      "first": 1600,
+      "last": 1624,
+      "mean_per_1000": 26.08021042534907
+    },
+    {
+      "quarter_start": 1625,
+      "n": 24,
+      "first": 1625,
+      "last": 1649,
+      "mean_per_1000": 27.775683686255544
+    },
+    {
+      "quarter_start": 1650,
+      "n": 27,
+      "first": 1650,
+      "last": 1674,
+      "mean_per_1000": 21.659945812657188
+    },
+    {
+      "quarter_start": 1675,
+      "n": 30,
+      "first": 1675,
+      "last": 1698,
+      "mean_per_1000": 25.136558983532897
+    },
+    {
+      "quarter_start": 1700,
+      "n": 2,
+      "first": 1700,
+      "last": 1700,
+      "mean_per_1000": 23.578129193881555
+    }
+  ],
+  "paired_inference": [
+    {
+      "group": "P1A",
+      "metric": "II",
+      "mean": 0.049785100258414,
+      "lo": 0.033866375625746,
+      "hi": 0.065160250318665,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "I",
+      "mean": 0.047681528242456,
+      "lo": 0.031771902194966,
+      "hi": 0.066723354517341,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "F",
+      "mean": 0.045185035408881,
+      "lo": 0.029456712398177,
+      "hi": 0.062620680037347,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "R",
+      "mean": 0.049047339445386,
+      "lo": 0.033498145279266,
+      "hi": 0.065941380680979,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "All",
+      "mean": 0.04820304930213,
+      "lo": 0.032983975065045,
+      "hi": 0.065203664088033,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "O",
+      "mean": 0.044523672158754,
+      "lo": 0.028743583638934,
+      "hi": 0.06140060424023,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "early",
+      "mean": 39.5255420152395,
+      "lo": 33.6510537244022,
+      "hi": 45.71955958681584,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "reset",
+      "mean": 33.895061934471464,
+      "lo": 29.101609905261864,
+      "hi": 39.41096406592836,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "promoted",
+      "mean": 24.12469539806729,
+      "lo": 21.785052892552525,
+      "hi": 26.535905398645184,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "all_stops",
+      "mean": 20.724339381189928,
+      "lo": 19.071525717135483,
+      "hi": 22.43430626893341,
+      "n": 21,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P1A",
+      "metric": "II-I",
+      "mean": 0.002103572015959,
+      "lo": -0.00029674760699,
+      "hi": 0.0045066778085,
+      "n": 21,
+      "sign_p": 0.026603698730469,
+      "flip_p": 0.108760833740234,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "I-F",
+      "mean": 0.002496492833574,
+      "lo": 0.001000200270236,
+      "hi": 0.003918847796982,
+      "n": 21,
+      "sign_p": 0.078353881835938,
+      "flip_p": 0.004904747009277,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "II-F",
+      "mean": 0.004600064849533,
+      "lo": 0.002876007985351,
+      "hi": 0.006648613071742,
+      "n": 21,
+      "sign_p": 0.001489639282226,
+      "flip_p": 6.6757202148e-05,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "F-O",
+      "mean": 0.000661363250127,
+      "lo": 3.1032700132e-05,
+      "hi": 0.001412476417759,
+      "n": 21,
+      "sign_p": 0.663623809814453,
+      "flip_p": 0.079915046691894,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "II-O",
+      "mean": 0.00526142809966,
+      "lo": 0.003287461330643,
+      "hi": 0.007614728064178,
+      "n": 21,
+      "sign_p": 2.0980834961e-05,
+      "flip_p": 1.4305114746e-05,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "early-reset",
+      "mean": 5.630480080768034,
+      "lo": 2.230882001396465,
+      "hi": 9.794517755897852,
+      "n": 21,
+      "sign_p": 0.078353881835938,
+      "flip_p": 0.001789093017578,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "promoted-reset",
+      "mean": -9.770366536404165,
+      "lo": -14.288505186068363,
+      "hi": -6.107453669771792,
+      "n": 21,
+      "sign_p": 2.0980834961e-05,
+      "flip_p": 1.1444091797e-05,
+      "ties": 0.0
+    },
+    {
+      "group": "P1A",
+      "metric": "early-promoted",
+      "mean": 15.4008466171722,
+      "lo": 11.085236575940584,
+      "hi": 19.903403402810188,
+      "n": 21,
+      "sign_p": 9.53674316e-07,
+      "flip_p": 9.53674316e-07,
+      "ties": 0.0
+    },
+    {
+      "group": "P2A",
+      "metric": "II",
+      "mean": 0.132415572148445,
+      "lo": 0.08898416921223,
+      "hi": 0.181968408465707,
+      "n": 22,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P2A",
+      "metric": "I",
+      "mean": 0.06316443089775,
+      "lo": 0.043690473013384,
+      "hi": 0.08460678403834,
+      "n": 22,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P2A",
+      "metric": "F",
+      "mean": 0.045227305148687,
+      "lo": 0.032906082146448,
+      "hi": 0.058765212351441,
+      "n": 22,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P2A",
+      "metric": "II-I",
+      "mean": 0.069251141250695,
+      "lo": 0.041001380112654,
+      "hi": 0.098484151189494,
+      "n": 22,
+      "sign_p": 1.0967254639e-05,
+      "flip_p": 9.53674316e-07,
+      "ties": 0.0
+    },
+    {
+      "group": "P2A",
+      "metric": "I-F",
+      "mean": 0.017937125749063,
+      "lo": 0.007816257959165,
+      "hi": 0.028488987066836,
+      "n": 22,
+      "sign_p": 0.052478790283203,
+      "flip_p": 0.003132820129394,
+      "ties": 0.0
+    },
+    {
+      "group": "P2A",
+      "metric": "II-F",
+      "mean": 0.087188266999758,
+      "lo": 0.049222165472152,
+      "hi": 0.128410239352557,
+      "n": 22,
+      "sign_p": 0.016900539398193,
+      "flip_p": 0.000171661376953,
+      "ties": 0.0
+    },
+    {
+      "group": "P4A",
+      "metric": "II",
+      "mean": 0.034521243696473,
+      "lo": 0.029727032675382,
+      "hi": 0.03963019854705,
+      "n": 54,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4A",
+      "metric": "I",
+      "mean": 0.028673698678518,
+      "lo": 0.024360430654466,
+      "hi": 0.033258832206861,
+      "n": 54,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4A",
+      "metric": "F",
+      "mean": 0.029415141009045,
+      "lo": 0.025133055546389,
+      "hi": 0.033798252818048,
+      "n": 54,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4A",
+      "metric": "D512",
+      "mean": 0.07903422384487,
+      "lo": 0.062292656731862,
+      "hi": 0.095832031261665,
+      "n": 54,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4A",
+      "metric": "II-I",
+      "mean": 0.005847545017955,
+      "lo": 0.004581950240316,
+      "hi": 0.007148868940927,
+      "n": 54,
+      "sign_p": 1.65e-13,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4A",
+      "metric": "I-F",
+      "mean": -0.000741442330526,
+      "lo": -0.001452905934355,
+      "hi": -5.1914337798e-05,
+      "n": 54,
+      "sign_p": 0.075904729489101,
+      "flip_p": 0.046739532604674,
+      "ties": 0.0
+    },
+    {
+      "group": "P4A",
+      "metric": "II-F",
+      "mean": 0.005106102687428,
+      "lo": 0.003774697827977,
+      "hi": 0.006624775139462,
+      "n": 54,
+      "sign_p": 3.25653e-09,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4A",
+      "metric": "II-D512",
+      "mean": -0.044512980148397,
+      "lo": -0.05995194900775,
+      "hi": -0.029891450537994,
+      "n": 54,
+      "sign_p": 0.000535435502857,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4B",
+      "metric": "II",
+      "mean": 0.18869195946941,
+      "lo": 0.18410655238903,
+      "hi": 0.1931660182261,
+      "n": 100,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4B",
+      "metric": "I",
+      "mean": 0.180390773675519,
+      "lo": 0.17573144559225,
+      "hi": 0.185098606390673,
+      "n": 100,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4B",
+      "metric": "F",
+      "mean": 0.171663186129726,
+      "lo": 0.167309103927641,
+      "hi": 0.176253539900452,
+      "n": 100,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4B",
+      "metric": "D512",
+      "mean": 0.292137534844588,
+      "lo": 0.287790339760529,
+      "hi": 0.296214383993869,
+      "n": 100,
+      "sign_p": null,
+      "flip_p": null,
+      "ties": null
+    },
+    {
+      "group": "P4B",
+      "metric": "II-I",
+      "mean": 0.008301185793891,
+      "lo": 0.007008391050997,
+      "hi": 0.009535531154015,
+      "n": 100,
+      "sign_p": 3.208563668244e-19,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4B",
+      "metric": "I-F",
+      "mean": 0.008727587545794,
+      "lo": 0.007523742996068,
+      "hi": 0.009989775160498,
+      "n": 100,
+      "sign_p": 3.32204897945365e-18,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4B",
+      "metric": "II-F",
+      "mean": 0.017028773339685,
+      "lo": 0.015400083715891,
+      "hi": 0.018593884900691,
+      "n": 100,
+      "sign_p": 1.59349902854644e-28,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    },
+    {
+      "group": "P4B",
+      "metric": "II-D512",
+      "mean": -0.103445575375178,
+      "lo": -0.108390595285709,
+      "hi": -0.098789174098928,
+      "n": 100,
+      "sign_p": 1.57772181044202e-30,
+      "flip_p": 9.999900001e-06,
+      "ties": 0.0
+    }
+  ],
+  "macro": [
+    {
+      "period": "E1",
+      "metric": "sent_len_mean",
+      "mean": 29.564257178096103,
+      "lo": 26.211824225236164,
+      "hi": 33.212767400729746,
+      "n": 55
+    },
+    {
+      "period": "E1",
+      "metric": "R",
+      "mean": 22.72210481811794,
+      "lo": 20.158385385955064,
+      "hi": 25.758604628317634,
+      "n": 55
+    },
+    {
+      "period": "E1",
+      "metric": "All",
+      "mean": 19.290746888992462,
+      "lo": 16.903462663337773,
+      "hi": 21.863587929014628,
+      "n": 55
+    },
+    {
+      "period": "E1",
+      "metric": "EOLhyphen_rate",
+      "mean": 24.113043499111598,
+      "lo": 21.363348991474712,
+      "hi": 26.97202638864053,
+      "n": 55
+    },
+    {
+      "period": "E2",
+      "metric": "sent_len_mean",
+      "mean": 39.34603549302402,
+      "lo": 35.175360734620206,
+      "hi": 44.14609315858873,
+      "n": 73
+    },
+    {
+      "period": "E2",
+      "metric": "R",
+      "mean": 28.42482070556165,
+      "lo": 25.945938521929985,
+      "hi": 31.18524351062952,
+      "n": 73
+    },
+    {
+      "period": "E2",
+      "metric": "All",
+      "mean": 24.029916481862568,
+      "lo": 21.94957218121733,
+      "hi": 26.1358941796486,
+      "n": 73
+    },
+    {
+      "period": "E2",
+      "metric": "EOLhyphen_rate",
+      "mean": 26.4635668326198,
+      "lo": 24.78896400527192,
+      "hi": 28.3259878049608,
+      "n": 73
+    },
+    {
+      "period": "E3",
+      "metric": "sent_len_mean",
+      "mean": 36.814728740854285,
+      "lo": 33.204871115216285,
+      "hi": 40.54907361683531,
+      "n": 78
+    },
+    {
+      "period": "E3",
+      "metric": "R",
+      "mean": 24.961798177641374,
+      "lo": 23.148107469640635,
+      "hi": 26.823113029872616,
+      "n": 78
+    },
+    {
+      "period": "E3",
+      "metric": "All",
+      "mean": 21.735650271357837,
+      "lo": 20.1635278080162,
+      "hi": 23.316969714248177,
+      "n": 78
+    },
+    {
+      "period": "E3",
+      "metric": "EOLhyphen_rate",
+      "mean": 24.24888764763686,
+      "lo": 22.280823142776,
+      "hi": 26.256794855206167,
+      "n": 78
+    },
+    {
+      "period": "PG1",
+      "metric": "sent_len_mean",
+      "mean": 29.46330697604483,
+      "lo": 25.951509871816445,
+      "hi": 32.79969063102103,
+      "n": 17
+    },
+    {
+      "period": "PG1",
+      "metric": "R",
+      "mean": 23.161816256045626,
+      "lo": 20.388665199389152,
+      "hi": 25.65708052628103,
+      "n": 17
+    },
+    {
+      "period": "PG1",
+      "metric": "All",
+      "mean": 20.721220030453395,
+      "lo": 18.272687139131754,
+      "hi": 23.075556269442327,
+      "n": 17
+    },
+    {
+      "period": "PG2",
+      "metric": "sent_len_mean",
+      "mean": 25.168022868768443,
+      "lo": 23.731985146542,
+      "hi": 26.63874326355509,
+      "n": 38
+    },
+    {
+      "period": "PG2",
+      "metric": "R",
+      "mean": 21.418199369875698,
+      "lo": 20.394309851263078,
+      "hi": 22.427450144128468,
+      "n": 38
+    },
+    {
+      "period": "PG2",
+      "metric": "All",
+      "mean": 19.23278038795992,
+      "lo": 18.317564085623825,
+      "hi": 20.17605268019537,
+      "n": 38
+    },
+    {
+      "period": "PG3",
+      "metric": "sent_len_mean",
+      "mean": 24.44960208814723,
+      "lo": 22.953384499310307,
+      "hi": 25.985125517802988,
+      "n": 51
+    },
+    {
+      "period": "PG3",
+      "metric": "R",
+      "mean": 22.173148962806064,
+      "lo": 20.97705340944307,
+      "hi": 23.450752563464896,
+      "n": 51
+    },
+    {
+      "period": "PG3",
+      "metric": "All",
+      "mean": 20.091981071413567,
+      "lo": 19.064374544341096,
+      "hi": 21.163046676398885,
+      "n": 51
+    },
+    {
+      "period": "Z1",
+      "metric": "particles",
+      "mean": 39.33160017499807,
+      "lo": 30.501772871972392,
+      "hi": 48.206650067511774,
+      "n": 37
+    },
+    {
+      "period": "Z1",
+      "metric": "visible",
+      "mean": 207.25601876248732,
+      "lo": 188.17519347447612,
+      "hi": 222.58194998450176,
+      "n": 37
+    },
+    {
+      "period": "Z1",
+      "metric": "cadence",
+      "mean": 26.101322021765974,
+      "lo": 22.383928549152344,
+      "hi": 29.853380868262555,
+      "n": 37
+    },
+    {
+      "period": "Z1",
+      "metric": "finals",
+      "mean": 32.340520098507646,
+      "lo": 23.553777073610924,
+      "hi": 41.708203047216,
+      "n": 37
+    },
+    {
+      "period": "Z1",
+      "metric": "openers",
+      "mean": 6.991080076490431,
+      "lo": 4.682887802063006,
+      "hi": 9.608468044931236,
+      "n": 37
+    },
+    {
+      "period": "Z2",
+      "metric": "particles",
+      "mean": 36.11143830346163,
+      "lo": 30.996577077016727,
+      "hi": 41.71498480978032,
+      "n": 55
+    },
+    {
+      "period": "Z2",
+      "metric": "visible",
+      "mean": 201.01440851521,
+      "lo": 194.6678187591689,
+      "hi": 207.41762322492053,
+      "n": 55
+    },
+    {
+      "period": "Z2",
+      "metric": "cadence",
+      "mean": 34.57312078563871,
+      "lo": 30.85374772480262,
+      "hi": 38.76964248695155,
+      "n": 55
+    },
+    {
+      "period": "Z2",
+      "metric": "finals",
+      "mean": 29.495954462996764,
+      "lo": 24.48990427573395,
+      "hi": 34.95253299681425,
+      "n": 55
+    },
+    {
+      "period": "Z2",
+      "metric": "openers",
+      "mean": 6.615483840464877,
+      "lo": 4.912248070771467,
+      "hi": 8.58798961402614,
+      "n": 55
+    },
+    {
+      "period": "Z3",
+      "metric": "particles",
+      "mean": 35.15571118940607,
+      "lo": 30.0924088051238,
+      "hi": 40.92193098022717,
+      "n": 59
+    },
+    {
+      "period": "Z3",
+      "metric": "visible",
+      "mean": 189.62623177587892,
+      "lo": 184.36283837547705,
+      "hi": 194.6305401548855,
+      "n": 59
+    },
+    {
+      "period": "Z3",
+      "metric": "cadence",
+      "mean": 26.953804086096444,
+      "lo": 24.647155448581994,
+      "hi": 29.415756642158176,
+      "n": 59
+    },
+    {
+      "period": "Z3",
+      "metric": "finals",
+      "mean": 29.916261536892456,
+      "lo": 24.98223185718657,
+      "hi": 35.400103402733265,
+      "n": 59
+    },
+    {
+      "period": "Z3",
+      "metric": "openers",
+      "mean": 5.239449652513612,
+      "lo": 4.360259152566924,
+      "hi": 6.249081998951454,
+      "n": 59
+    },
+    {
+      "period": "Z4a",
+      "metric": "particles",
+      "mean": 19.158672208386584,
+      "lo": 12.541244254700326,
+      "hi": 26.128713489624268,
+      "n": 23
+    },
+    {
+      "period": "Z4a",
+      "metric": "visible",
+      "mean": 138.1615916204911,
+      "lo": 126.44183324095746,
+      "hi": 149.10045133759235,
+      "n": 23
+    },
+    {
+      "period": "Z4a",
+      "metric": "cadence",
+      "mean": 19.14899309947113,
+      "lo": 15.84833251293015,
+      "hi": 22.642376856263105,
+      "n": 23
+    },
+    {
+      "period": "Z4a",
+      "metric": "finals",
+      "mean": 15.267846532546866,
+      "lo": 9.93818412815215,
+      "hi": 20.73752252533025,
+      "n": 23
+    },
+    {
+      "period": "Z4a",
+      "metric": "openers",
+      "mean": 3.89082567583972,
+      "lo": 2.696951488118912,
+      "hi": 5.244458344983576,
+      "n": 23
+    },
+    {
+      "period": "Z4b",
+      "metric": "particles",
+      "mean": 3.048491184199458,
+      "lo": 1.636258425180526,
+      "hi": 4.59480021861638,
+      "n": 25
+    },
+    {
+      "period": "Z4b",
+      "metric": "visible",
+      "mean": 96.13489800596166,
+      "lo": 80.15664016359955,
+      "hi": 110.30452672586296,
+      "n": 25
+    },
+    {
+      "period": "Z4b",
+      "metric": "cadence",
+      "mean": 7.495696846188491,
+      "lo": 4.854691781716078,
+      "hi": 10.718244917940066,
+      "n": 25
+    },
+    {
+      "period": "Z4b",
+      "metric": "finals",
+      "mean": 2.102713197953738,
+      "lo": 1.014395841858173,
+      "hi": 3.278547056948846,
+      "n": 25
+    },
+    {
+      "period": "Z4b",
+      "metric": "openers",
+      "mean": 0.94577798624572,
+      "lo": 0.297913066090075,
+      "hi": 1.731307856839478,
+      "n": 25
+    }
+  ],
+  "variance": [
+    {
+      "ruler": "II",
+      "level": "lang",
+      "increment": 0.36845942751714,
+      "cumulative": 0.36845942751714,
+      "n": 2
+    },
+    {
+      "ruler": "II",
+      "level": "regime",
+      "increment": 0.132444768544644,
+      "cumulative": 0.500904196061784,
+      "n": 4
+    },
+    {
+      "ruler": "II",
+      "level": "period",
+      "increment": 0.074976419966947,
+      "cumulative": 0.575880616028731,
+      "n": 18
+    },
+    {
+      "ruler": "II",
+      "level": "cluster",
+      "increment": 0.356104780062358,
+      "cumulative": 0.931985396091089,
+      "n": 756
+    },
+    {
+      "ruler": "II",
+      "level": "family",
+      "increment": 0.064660778320515,
+      "cumulative": 0.996646174411604,
+      "n": 935
+    },
+    {
+      "ruler": "II",
+      "level": "key",
+      "increment": 0.003353825588396,
+      "cumulative": 1.0,
+      "n": 940
+    },
+    {
+      "ruler": "I",
+      "level": "lang",
+      "increment": 0.409784423968307,
+      "cumulative": 0.409784423968307,
+      "n": 2
+    },
+    {
+      "ruler": "I",
+      "level": "regime",
+      "increment": 0.112135928156086,
+      "cumulative": 0.521920352124393,
+      "n": 4
+    },
+    {
+      "ruler": "I",
+      "level": "period",
+      "increment": 0.068019991589546,
+      "cumulative": 0.589940343713939,
+      "n": 18
+    },
+    {
+      "ruler": "I",
+      "level": "cluster",
+      "increment": 0.34455925726854,
+      "cumulative": 0.93449960098248,
+      "n": 756
+    },
+    {
+      "ruler": "I",
+      "level": "family",
+      "increment": 0.063454227673963,
+      "cumulative": 0.997953828656442,
+      "n": 935
+    },
+    {
+      "ruler": "I",
+      "level": "key",
+      "increment": 0.002046171343558,
+      "cumulative": 1.0,
+      "n": 940
+    },
+    {
+      "ruler": "F",
+      "level": "lang",
+      "increment": 0.437758831115406,
+      "cumulative": 0.437758831115406,
+      "n": 2
+    },
+    {
+      "ruler": "F",
+      "level": "regime",
+      "increment": 0.106630869833366,
+      "cumulative": 0.544389700948772,
+      "n": 4
+    },
+    {
+      "ruler": "F",
+      "level": "period",
+      "increment": 0.063287833368287,
+      "cumulative": 0.60767753431706,
+      "n": 18
+    },
+    {
+      "ruler": "F",
+      "level": "cluster",
+      "increment": 0.328464482850262,
+      "cumulative": 0.936142017167322,
+      "n": 756
+    },
+    {
+      "ruler": "F",
+      "level": "family",
+      "increment": 0.062173562772836,
+      "cumulative": 0.998315579940158,
+      "n": 935
+    },
+    {
+      "ruler": "F",
+      "level": "key",
+      "increment": 0.001684420059842,
+      "cumulative": 1.0,
+      "n": 940
+    }
+  ],
+  "family_retrieval": [
+    {
+      "ruler": "II",
+      "families": 7,
+      "top1": 7,
+      "perms": 5040,
+      "p": 0.000198412698413,
+      "distance": 0.191544280666511
+    },
+    {
+      "ruler": "I",
+      "families": 7,
+      "top1": 7,
+      "perms": 5040,
+      "p": 0.000198412698413,
+      "distance": 0.148021370913608
+    },
+    {
+      "ruler": "F",
+      "families": 7,
+      "top1": 7,
+      "perms": 5040,
+      "p": 0.000198412698413,
+      "distance": 0.142888325186138
+    }
+  ],
+  "slip_test": [
+    {
+      "bundle": "all",
+      "n": 71,
+      "chars": 24.140845070422536,
+      "hits": 4,
+      "expected": 3.007013274216973,
+      "two_sided": 0.760437919546987
+    },
+    {
+      "bundle": "丙",
+      "n": 14,
+      "chars": 19.0,
+      "hits": 1,
+      "expected": 0.521373766898064,
+      "two_sided": 1.0
+    },
+    {
+      "bundle": "乙",
+      "n": 18,
+      "chars": 21.22222222222222,
+      "hits": 1,
+      "expected": 0.285498462889767,
+      "two_sided": 0.255394524959742
+    },
+    {
+      "bundle": "甲",
+      "n": 39,
+      "chars": 27.33333333333333,
+      "hits": 2,
+      "expected": 2.200141044429143,
+      "two_sided": 1.0
+    }
+  ],
+  "career_did": [
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "sent_len_mean",
+      "trend": false,
+      "n": 73,
+      "rank": 16,
+      "columns": 16,
+      "beta": 9.916302143934551,
+      "se": 2.189441216346224,
+      "lo": 5.037923105653446,
+      "hi": 14.79468118221566
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "sent_len_mean",
+      "trend": true,
+      "n": 73,
+      "rank": 27,
+      "columns": 27,
+      "beta": 11.205018348694551,
+      "se": 2.376952958748102,
+      "lo": 5.908837111964177,
+      "hi": 16.501199585424928
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots4_6",
+      "trend": false,
+      "n": 73,
+      "rank": 16,
+      "columns": 16,
+      "beta": -5.07646298253704,
+      "se": 2.454092949640874,
+      "lo": -10.544522830017469,
+      "hi": 0.391596864943387
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots4_6",
+      "trend": true,
+      "n": 73,
+      "rank": 27,
+      "columns": 27,
+      "beta": -5.439357006271379,
+      "se": 3.104253053996352,
+      "lo": -12.356063842277695,
+      "hi": 1.477349829734939
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots19_20",
+      "trend": false,
+      "n": 73,
+      "rank": 16,
+      "columns": 16,
+      "beta": -1.964816873656507,
+      "se": 0.437999346182646,
+      "lo": -2.940740234030645,
+      "hi": -0.988893513282368
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots19_20",
+      "trend": true,
+      "n": 73,
+      "rank": 27,
+      "columns": 27,
+      "beta": -10.666218521796736,
+      "se": 1.906211150799514,
+      "lo": -14.913521646982602,
+      "hi": -6.418915396610871
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots11_13",
+      "trend": false,
+      "n": 73,
+      "rank": 16,
+      "columns": 16,
+      "beta": 1.809102395257566,
+      "se": 3.285991430186314,
+      "lo": -5.512542777634503,
+      "hi": 9.130747568149635
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "slots11_13",
+      "trend": true,
+      "n": 73,
+      "rank": 27,
+      "columns": 27,
+      "beta": -14.529678889617998,
+      "se": 5.706024428761334,
+      "lo": -27.243493609723917,
+      "hi": -1.815864169512082
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "Fdrift",
+      "trend": false,
+      "n": 73,
+      "rank": 16,
+      "columns": 16,
+      "beta": -0.001266743464709,
+      "se": 0.003588305054538,
+      "lo": -0.009261985369504,
+      "hi": 0.006728498440085
+    },
+    {
+      "author": "James",
+      "cut": 1897,
+      "metric": "Fdrift",
+      "trend": true,
+      "n": 73,
+      "rank": 27,
+      "columns": 27,
+      "beta": -0.016815960232928,
+      "se": 0.002652887284839,
+      "lo": -0.02272696146222,
+      "hi": -0.010904959003637
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "sent_len_mean",
+      "trend": false,
+      "n": 68,
+      "rank": 16,
+      "columns": 16,
+      "beta": -4.933894659643008,
+      "se": 1.798666839497115,
+      "lo": -8.941574126505891,
+      "hi": -0.926215192780126
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "sent_len_mean",
+      "trend": true,
+      "n": 68,
+      "rank": 27,
+      "columns": 27,
+      "beta": -2.828604539914412,
+      "se": 6.531908499155678,
+      "lo": -17.38260364450253,
+      "hi": 11.725394564673708
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots4_6",
+      "trend": false,
+      "n": 68,
+      "rank": 16,
+      "columns": 16,
+      "beta": -3.453428016237847,
+      "se": 3.173080355447732,
+      "lo": -10.523491636685357,
+      "hi": 3.616635604209662
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots4_6",
+      "trend": true,
+      "n": 68,
+      "rank": 27,
+      "columns": 27,
+      "beta": -14.952503778895595,
+      "se": 4.172494133398711,
+      "lo": -24.249400067206068,
+      "hi": -5.655607490585128
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots19_20",
+      "trend": false,
+      "n": 68,
+      "rank": 16,
+      "columns": 16,
+      "beta": -1.395676432678262,
+      "se": 0.883999263352626,
+      "lo": -3.365349536481494,
+      "hi": 0.57399667112497
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots19_20",
+      "trend": true,
+      "n": 68,
+      "rank": 27,
+      "columns": 27,
+      "beta": -9.41918419512078,
+      "se": 3.01062476135956,
+      "lo": -16.127274194657918,
+      "hi": -2.71109419558364
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots11_13",
+      "trend": false,
+      "n": 68,
+      "rank": 16,
+      "columns": 16,
+      "beta": -5.243587899030352,
+      "se": 2.341899410958589,
+      "lo": -10.461664964030955,
+      "hi": -0.025510834029749
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "slots11_13",
+      "trend": true,
+      "n": 68,
+      "rank": 27,
+      "columns": 27,
+      "beta": 0.986741187297483,
+      "se": 8.64572808129787,
+      "lo": -18.27714145435105,
+      "hi": 20.25062382894601
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "Fdrift",
+      "trend": false,
+      "n": 68,
+      "rank": 16,
+      "columns": 16,
+      "beta": 0.001896907350421,
+      "se": 0.003126755594683,
+      "lo": -0.005069938270757,
+      "hi": 0.008863752971599
+    },
+    {
+      "author": "Twain",
+      "cut": 1897,
+      "metric": "Fdrift",
+      "trend": true,
+      "n": 68,
+      "rank": 27,
+      "columns": 27,
+      "beta": -0.01597724493087,
+      "se": 0.005295036840738,
+      "lo": -0.027775322238417,
+      "hi": -0.004179167623323
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "sent_len_mean",
+      "trend": false,
+      "n": 68,
+      "rank": 17,
+      "columns": 17,
+      "beta": -4.743075930361695,
+      "se": 1.356328907724608,
+      "lo": -7.765165065734999,
+      "hi": -1.720986794988389
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "sent_len_mean",
+      "trend": true,
+      "n": 68,
+      "rank": 28,
+      "columns": 28,
+      "beta": 1.257044528815992,
+      "se": 5.448852552697571,
+      "lo": -10.883755542594054,
+      "hi": 13.39784460022604
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots4_6",
+      "trend": false,
+      "n": 68,
+      "rank": 17,
+      "columns": 17,
+      "beta": 3.849337580982184,
+      "se": 4.801649465760621,
+      "lo": -6.849404147298193,
+      "hi": 14.54807930926256
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots4_6",
+      "trend": true,
+      "n": 68,
+      "rank": 28,
+      "columns": 28,
+      "beta": 9.287749459387603,
+      "se": 2.019566497347572,
+      "lo": 4.787874882477644,
+      "hi": 13.787624036297563
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots19_20",
+      "trend": false,
+      "n": 68,
+      "rank": 17,
+      "columns": 17,
+      "beta": 1.543184671619958,
+      "se": 1.095327381941591,
+      "lo": -0.89735682372851,
+      "hi": 3.983726166968426
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots19_20",
+      "trend": true,
+      "n": 68,
+      "rank": 28,
+      "columns": 28,
+      "beta": 4.250404957754487,
+      "se": 1.424303308942838,
+      "lo": 1.076859418086339,
+      "hi": 7.423950497422635
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots11_13",
+      "trend": false,
+      "n": 68,
+      "rank": 17,
+      "columns": 17,
+      "beta": -17.219964295489845,
+      "se": 8.302761727720627,
+      "lo": -35.71967027980886,
+      "hi": 1.279741688829169
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "slots11_13",
+      "trend": true,
+      "n": 68,
+      "rank": 28,
+      "columns": 28,
+      "beta": -8.348735989896653,
+      "se": 9.025527152051117,
+      "lo": -28.458863697038776,
+      "hi": 11.76139171724547
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "Fdrift",
+      "trend": false,
+      "n": 68,
+      "rank": 17,
+      "columns": 17,
+      "beta": -0.00344373002632,
+      "se": 0.003785390492912,
+      "lo": -0.011878105653518,
+      "hi": 0.004990645600878
+    },
+    {
+      "author": "Twain",
+      "cut": 1874,
+      "metric": "Fdrift",
+      "trend": true,
+      "n": 68,
+      "rank": 28,
+      "columns": 28,
+      "beta": 0.001825730545563,
+      "se": 0.003915152240274,
+      "lo": -0.006897772272434,
+      "hi": 0.01054923336356
+    }
+  ],
+  "digital_permutation": [
+    {
+      "group": "P4A",
+      "ruler": "II",
+      "n": 54,
+      "statistic": 2.1353263173e-05,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4A",
+      "ruler": "I",
+      "n": 54,
+      "statistic": 1.9108115512e-05,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4A",
+      "ruler": "F",
+      "n": 54,
+      "statistic": 3.696656126e-05,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4A",
+      "ruler": "D512",
+      "n": 54,
+      "statistic": 4.2480825333e-05,
+      "extreme": 3113,
+      "p": 0.031139688603114,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4B",
+      "ruler": "II",
+      "n": 100,
+      "statistic": 0.000116721639318,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4B",
+      "ruler": "I",
+      "n": 100,
+      "statistic": 0.0001363813154,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4B",
+      "ruler": "F",
+      "n": 100,
+      "statistic": 0.000153752942361,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    },
+    {
+      "group": "P4B",
+      "ruler": "D512",
+      "n": 100,
+      "statistic": 0.000177899817334,
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "draws": 100000,
+      "seed": 20261229
+    }
+  ],
+  "prediction_gains": [
+    {
+      "baseline": "scalar",
+      "metric": "loss",
+      "gain": 1.356975743709596,
+      "lo": 1.268307456933301,
+      "hi": 1.44229066378766
+    },
+    {
+      "baseline": "scalar",
+      "metric": "accuracy",
+      "gain": 29.022909832979565,
+      "lo": 24.58514473457984,
+      "hi": 33.33045456095485
+    },
+    {
+      "baseline": "equal",
+      "metric": "loss",
+      "gain": 0.080420011951836,
+      "lo": 0.023028734352974,
+      "hi": 0.135002909477864
+    },
+    {
+      "baseline": "equal",
+      "metric": "accuracy",
+      "gain": -4.991311035396213,
+      "lo": -8.27789506654366,
+      "hi": -1.773701446801816
+    }
+  ],
+  "family_sensitivity": [
+    {
+      "group": "P1A",
+      "n_units": 15,
+      "mean": 0.005734548555473,
+      "lo": 0.003593251727766,
+      "hi": 0.008489451768263,
+      "p": 6.103515625e-05
+    },
+    {
+      "group": "P2A",
+      "n_units": 7,
+      "mean": 0.021898165824305,
+      "lo": 1.617198447e-06,
+      "hi": 0.05789667392232,
+      "p": 0.15625
+    }
+  ],
+  "europe_pmc_summary": [
+    {
+      "ruler": "II",
+      "n": 29,
+      "mean": 0.034540551033842,
+      "lo": 0.02819417959207,
+      "hi": 0.04168382233272
+    },
+    {
+      "ruler": "I",
+      "n": 29,
+      "mean": 0.027662631097575,
+      "lo": 0.022029319119817,
+      "hi": 0.033957584985195
+    },
+    {
+      "ruler": "F",
+      "n": 29,
+      "mean": 0.029268708243959,
+      "lo": 0.023658641984976,
+      "hi": 0.035341345181145
+    },
+    {
+      "ruler": "D512",
+      "n": 29,
+      "mean": 0.08490915682985,
+      "lo": 0.059663229869851,
+      "hi": 0.111508706662323
+    }
+  ],
+  "model_scores": [
+    {
+      "model": "ridge",
+      "nll": 0.895908591842424,
+      "accuracy": 49.43697855575542
+    },
+    {
+      "model": "scalar",
+      "nll": 2.252884335552019,
+      "accuracy": 20.414068722775852
+    },
+    {
+      "model": "equal",
+      "nll": 0.97632860379426,
+      "accuracy": 54.42828959115164
+    }
+  ],
+  "permutation_replay": [
+    {
+      "group": "P4A",
+      "ruler": "II",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4A",
+      "ruler": "I",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4A",
+      "ruler": "F",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4A",
+      "ruler": "D512",
+      "extreme": 3113,
+      "p": 0.031139688603114,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4B",
+      "ruler": "II",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4B",
+      "ruler": "I",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4B",
+      "ruler": "F",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    },
+    {
+      "group": "P4B",
+      "ruler": "D512",
+      "extreme": 0,
+      "p": 9.999900001e-06,
+      "discrepancy": 0.0
+    }
+  ],
+  "tables": {
+    "career_changes.csv": "af5be0ff31a8bdc44b8e41193ddbae204444daeecdeeadd7c989f13abba23227",
+    "career_did.csv": "fe2c7a0e12922c62daf0fc2620431b980281b9c74ffcdc11ba8b7017c4d38a39",
+    "career_panel.csv": "15b23655480ffbdbfd40c56db1b5300ab9b34258b7ff0fd62a1b32d161013144",
+    "cluster_class_scores.csv": "871ca3152c7ea28d6030bc4863c8e382738e5187d930578592ee9866e9d679ba",
+    "digital_permutation.csv": "0de2142f81d8c7f95c6a759a5cd67ce545e45388322f6507b68db394e6256941",
+    "europe_pmc_summary.csv": "5c0d1aad115d98575a9eebf20e886323b11361a36112b5d4dad79fd614c28616",
+    "family_matrix_F.csv": "df7dcc63ed6d1c34fb5f2ad31a3b7d111967247b1153ce25e609d5d109b5ddf0",
+    "family_matrix_I.csv": "b0dcbe9523941580f9729e2c0b830d6b2691c40d1097ec51a64b2e79eebdcbf6",
+    "family_matrix_II.csv": "04e73695df710c393a39c53ccf806c0ef8e43d038c2620fd28d753c752441af0",
+    "family_retrieval.csv": "2e04da6b5600d79470071d12bcfef1822301908e726b7b1113d9954100820d76",
+    "family_sensitivity.csv": "a61b26c1436e2585b060115929bb0ea61005647b66ab26fc371440a478750db4",
+    "macro.csv": "28f29ed563c8f46b7a4aa83d43540d025763dfc253543580395590fdd2ae2507",
+    "model_scores.csv": "0600355c25482313350b468ada8c4bc184333071d1a6336588b4e38a8e0f4cc5",
+    "outer_predictions.csv": "c04f59a214cf4ea561a7241f776861f5f89e700d89d90e12bb61e3f003cce8a6",
+    "pair_divergences.csv": "51730426cb3ef480ec29b79e234e18b5e3a2d2c04122d7ed2c38851da9b7bd46",
+    "pair_registry.csv": "8ff89d1956479d681800139d25fd4ef7738b45e1c15ba2e2b72365bcb6d7727e",
+    "paired_inference.csv": "5eff80a145b589f5dd0c306320cc9c31fcfa425c5614646e7516f34409739573",
+    "perturbations.csv": "84ce7e7da04a607d357ac63edda0757725ae75703b5801e7b7cbd34bf8e2288b",
+    "prediction_gains.csv": "6701f398c5cb52796e549198fd1fc7e40eb51341854fdd96b8ae9fdc7b4adfd7",
+    "slip_particle_counts.csv": "fcf416e3e92f81256f75aae79eed5c8ab2e66d4f56158aae8327390b6c2fd29e",
+    "slip_test.csv": "529686bf62237118e1cbb300c48e9ca277474bff430c92d2a8d2036d9de9496b",
+    "Source_rights_screened_subset.csv": "5a46c0470d68c3e35d3117a5d288be31fa890613ca66b047ab9de519474242fc",
+    "tcp_telemetry.csv": "6f80abd901718e2b19a3ab02a4c08339f334049d6c09bdc78a6b92a36d3116d9",
+    "variance.csv": "4e5319030aa3bf319d779e19c6046939c3e173523830b1679ca06be28ac1ae05",
+    "Witness_inventory.csv": "4817bf1a1f126db922673e0b5663caa7869fd3bf1b9c134b4fa615659d1b52a3",
+    "witness_metrics.csv": "3c24f30b523e1b129b86f7455b9da5d07711054c40e2b783a985149c9edb20cc"
+  },
+  "figures": {
+    "Fig1_Print_Typesetting_and_CrossCarrier_Pairs.pdf": "d239479436ade094e28431b1e70c9a7d0399543f48634b6c64b78f59d901817f",
+    "Fig1_Print_Typesetting_and_CrossCarrier_Pairs.png": "b77d8bc3af743b3ddb83ad9145112f053a0dc1412b50d6f9d1b824b35cb3ca52",
+    "Fig1_Print_Typesetting_and_CrossCarrier_Pairs_Editable.pptx": "0a15d004820fb32b3f59c4048c2d831b8ee670dc692269214ac4b7922241052d",
+    "Fig2_Chinese_Carriers_and_Global_Decoupling.pdf": "a9898e576485859f73df5c58f581b195a154596fa5f822c84427c1b4df8e5612",
+    "Fig2_Chinese_Carriers_and_Global_Decoupling.png": "131f5fb5714da33909455d95b94aebf0932c1510bc24c1e22c40fcab536d9d11",
+    "Fig2_Chinese_Carriers_and_Global_Decoupling_Editable.pptx": "5e27a5f7bb553a982e78b54f0ec1dada43cc9b80775d4cebe262e10414e59b04"
+  }
+}

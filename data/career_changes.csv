@@ -1,0 +1,166 @@
+target,cut,author,metric,shift
+James,1897,"Burroughs, John",sent_len_mean,1.1509911334757454
+James,1897,"Howells, William Dean",sent_len_mean,6.824100468652933
+James,1897,"James, Henry",sent_len_mean,12.373726874501742
+James,1897,"Matthews, Brander",sent_len_mean,2.8312731655877315
+James,1897,"Meynell, Alice",sent_len_mean,3.416912783762701
+James,1897,"Morley, John",sent_len_mean,-2.213688316195057
+James,1897,"Muir, John",sent_len_mean,-5.274253598030235
+James,1897,"Repplier, Agnes",sent_len_mean,-7.8790307184719595
+James,1897,"Roosevelt, Theodore",sent_len_mean,4.274957414640156
+James,1897,"Saintsbury, George",sent_len_mean,3.132562184838015
+James,1897,"Stephen, Leslie",sent_len_mean,-1.7425214502096331
+James,1897,"Burroughs, John",slots4_6,-2.955720658386241
+James,1897,"Howells, William Dean",slots4_6,-2.098960003574982
+James,1897,"James, Henry",slots4_6,-3.2541346747957753
+James,1897,"Matthews, Brander",slots4_6,-1.3033561657860773
+James,1897,"Meynell, Alice",slots4_6,-4.485721129870466
+James,1897,"Morley, John",slots4_6,12.391743605751888
+James,1897,"Muir, John",slots4_6,-1.8536198608296903
+James,1897,"Repplier, Agnes",slots4_6,13.36046483562726
+James,1897,"Roosevelt, Theodore",slots4_6,-3.1821757285053156
+James,1897,"Saintsbury, George",slots4_6,4.492355772766935
+James,1897,"Stephen, Leslie",slots4_6,0.8618307181265337
+James,1897,"Burroughs, John",slots19_20,0.8741398424255067
+James,1897,"Howells, William Dean",slots19_20,2.634671791531357
+James,1897,"James, Henry",slots19_20,-0.43822793312497765
+James,1897,"Matthews, Brander",slots19_20,-1.3721681220905175
+James,1897,"Meynell, Alice",slots19_20,0.011359113300084545
+James,1897,"Morley, John",slots19_20,-4.87892103968683
+James,1897,"Muir, John",slots19_20,-0.21455871716741015
+James,1897,"Repplier, Agnes",slots19_20,-0.42065207911842606
+James,1897,"Roosevelt, Theodore",slots19_20,3.7698838396142698
+James,1897,"Saintsbury, George",slots19_20,-0.025529419090570826
+James,1897,"Stephen, Leslie",slots19_20,-0.06220406002796963
+James,1897,"Burroughs, John",slots11_13,11.634809810362128
+James,1897,"Howells, William Dean",slots11_13,-11.363198768471378
+James,1897,"James, Henry",slots11_13,8.965141906398827
+James,1897,"Matthews, Brander",slots11_13,4.444274677601548
+James,1897,"Meynell, Alice",slots11_13,-4.364981439360292
+James,1897,"Morley, John",slots11_13,10.718303063731483
+James,1897,"Muir, John",slots11_13,6.97205775653071
+James,1897,"Repplier, Agnes",slots11_13,2.275199803343277
+James,1897,"Roosevelt, Theodore",slots11_13,8.022884943117553
+James,1897,"Saintsbury, George",slots11_13,8.22551994878269
+James,1897,"Stephen, Leslie",slots11_13,0.26756594851640614
+James,1897,"Burroughs, John",Fdrift,0.016595490827647826
+James,1897,"Howells, William Dean",Fdrift,-0.005662875120506597
+James,1897,"James, Henry",Fdrift,0.007745708603324396
+James,1897,"Matthews, Brander",Fdrift,0.022387994236934834
+James,1897,"Meynell, Alice",Fdrift,0.007774830227742484
+James,1897,"Morley, John",Fdrift,0.004711653193615408
+James,1897,"Muir, John",Fdrift,0.01917950440974786
+James,1897,"Repplier, Agnes",Fdrift,0.0146340959838135
+James,1897,"Roosevelt, Theodore",Fdrift,0.011692829695612179
+James,1897,"Saintsbury, George",Fdrift,0.002066804089234194
+James,1897,"Stephen, Leslie",Fdrift,0.011208874421202159
+Twain,1897,"Burroughs, John",sent_len_mean,1.1509911334757454
+Twain,1897,"Howells, William Dean",sent_len_mean,6.824100468652933
+Twain,1897,"Matthews, Brander",sent_len_mean,2.8312731655877315
+Twain,1897,"Meynell, Alice",sent_len_mean,3.416912783762701
+Twain,1897,"Morley, John",sent_len_mean,-2.213688316195057
+Twain,1897,"Muir, John",sent_len_mean,-5.274253598030235
+Twain,1897,"Repplier, Agnes",sent_len_mean,-7.8790307184719595
+Twain,1897,"Roosevelt, Theodore",sent_len_mean,4.274957414640156
+Twain,1897,"Saintsbury, George",sent_len_mean,3.132562184838015
+Twain,1897,"Stephen, Leslie",sent_len_mean,-1.7425214502096331
+Twain,1897,"Twain, Mark",sent_len_mean,-3.3179157360211384
+Twain,1897,"Burroughs, John",slots4_6,-2.955720658386241
+Twain,1897,"Howells, William Dean",slots4_6,-2.098960003574982
+Twain,1897,"Matthews, Brander",slots4_6,-1.3033561657860773
+Twain,1897,"Meynell, Alice",slots4_6,-4.485721129870466
+Twain,1897,"Morley, John",slots4_6,12.391743605751888
+Twain,1897,"Muir, John",slots4_6,-1.8536198608296903
+Twain,1897,"Repplier, Agnes",slots4_6,13.36046483562726
+Twain,1897,"Roosevelt, Theodore",slots4_6,-3.1821757285053156
+Twain,1897,"Saintsbury, George",slots4_6,4.492355772766935
+Twain,1897,"Stephen, Leslie",slots4_6,0.8618307181265337
+Twain,1897,"Twain, Mark",slots4_6,-2.265317354501775
+Twain,1897,"Burroughs, John",slots19_20,0.8741398424255067
+Twain,1897,"Howells, William Dean",slots19_20,2.634671791531357
+Twain,1897,"Matthews, Brander",slots19_20,-1.3721681220905175
+Twain,1897,"Meynell, Alice",slots19_20,0.011359113300084545
+Twain,1897,"Morley, John",slots19_20,-4.87892103968683
+Twain,1897,"Muir, John",slots19_20,-0.21455871716741015
+Twain,1897,"Repplier, Agnes",slots19_20,-0.42065207911842606
+Twain,1897,"Roosevelt, Theodore",slots19_20,3.7698838396142698
+Twain,1897,"Saintsbury, George",slots19_20,-0.025529419090570826
+Twain,1897,"Stephen, Leslie",slots19_20,-0.06220406002796963
+Twain,1897,"Twain, Mark",slots19_20,-0.49425836637674436
+Twain,1897,"Burroughs, John",slots11_13,11.634809810362128
+Twain,1897,"Howells, William Dean",slots11_13,-11.363198768471378
+Twain,1897,"Matthews, Brander",slots11_13,4.444274677601548
+Twain,1897,"Meynell, Alice",slots11_13,-4.364981439360292
+Twain,1897,"Morley, John",slots11_13,10.718303063731483
+Twain,1897,"Muir, John",slots11_13,6.97205775653071
+Twain,1897,"Repplier, Agnes",slots11_13,2.275199803343277
+Twain,1897,"Roosevelt, Theodore",slots11_13,8.022884943117553
+Twain,1897,"Saintsbury, George",slots11_13,8.22551994878269
+Twain,1897,"Stephen, Leslie",slots11_13,0.26756594851640614
+Twain,1897,"Twain, Mark",slots11_13,2.502400589181832
+Twain,1897,"Burroughs, John",Fdrift,0.016595490827647826
+Twain,1897,"Howells, William Dean",Fdrift,-0.005662875120506597
+Twain,1897,"Matthews, Brander",Fdrift,0.022387994236934834
+Twain,1897,"Meynell, Alice",Fdrift,0.007774830227742484
+Twain,1897,"Morley, John",Fdrift,0.004711653193615408
+Twain,1897,"Muir, John",Fdrift,0.01917950440974786
+Twain,1897,"Repplier, Agnes",Fdrift,0.0146340959838135
+Twain,1897,"Roosevelt, Theodore",Fdrift,0.011692829695612179
+Twain,1897,"Saintsbury, George",Fdrift,0.002066804089234194
+Twain,1897,"Stephen, Leslie",Fdrift,0.011208874421202159
+Twain,1897,"Twain, Mark",Fdrift,0.010908211233411996
+Twain,1874,"Burroughs, John",sent_len_mean,1.8653420495206845
+Twain,1874,"Howells, William Dean",sent_len_mean,
+Twain,1874,"Matthews, Brander",sent_len_mean,
+Twain,1874,"Meynell, Alice",sent_len_mean,
+Twain,1874,"Morley, John",sent_len_mean,4.7364845531866955
+Twain,1874,"Muir, John",sent_len_mean,
+Twain,1874,"Repplier, Agnes",sent_len_mean,
+Twain,1874,"Roosevelt, Theodore",sent_len_mean,
+Twain,1874,"Saintsbury, George",sent_len_mean,
+Twain,1874,"Stephen, Leslie",sent_len_mean,
+Twain,1874,"Twain, Mark",sent_len_mean,-3.720585838574312
+Twain,1874,"Burroughs, John",slots4_6,-3.401772466276114
+Twain,1874,"Howells, William Dean",slots4_6,
+Twain,1874,"Matthews, Brander",slots4_6,
+Twain,1874,"Meynell, Alice",slots4_6,
+Twain,1874,"Morley, John",slots4_6,2.8500432049883475
+Twain,1874,"Muir, John",slots4_6,
+Twain,1874,"Repplier, Agnes",slots4_6,
+Twain,1874,"Roosevelt, Theodore",slots4_6,
+Twain,1874,"Saintsbury, George",slots4_6,
+Twain,1874,"Stephen, Leslie",slots4_6,
+Twain,1874,"Twain, Mark",slots4_6,4.608153528038173
+Twain,1874,"Burroughs, John",slots19_20,1.330242709744649
+Twain,1874,"Howells, William Dean",slots19_20,
+Twain,1874,"Matthews, Brander",slots19_20,
+Twain,1874,"Meynell, Alice",slots19_20,
+Twain,1874,"Morley, John",slots19_20,0.8161002357573928
+Twain,1874,"Muir, John",slots19_20,
+Twain,1874,"Repplier, Agnes",slots19_20,
+Twain,1874,"Roosevelt, Theodore",slots19_20,
+Twain,1874,"Saintsbury, George",slots19_20,
+Twain,1874,"Stephen, Leslie",slots19_20,
+Twain,1874,"Twain, Mark",slots19_20,0.8485801341375172
+Twain,1874,"Burroughs, John",slots11_13,7.959511810628747
+Twain,1874,"Howells, William Dean",slots11_13,
+Twain,1874,"Matthews, Brander",slots11_13,
+Twain,1874,"Meynell, Alice",slots11_13,
+Twain,1874,"Morley, John",slots11_13,29.957487970260246
+Twain,1874,"Muir, John",slots11_13,
+Twain,1874,"Repplier, Agnes",slots11_13,
+Twain,1874,"Roosevelt, Theodore",slots11_13,
+Twain,1874,"Saintsbury, George",slots11_13,
+Twain,1874,"Stephen, Leslie",slots11_13,
+Twain,1874,"Twain, Mark",slots11_13,1.0524504841828275
+Twain,1874,"Burroughs, John",Fdrift,0.010057507663311822
+Twain,1874,"Howells, William Dean",Fdrift,
+Twain,1874,"Matthews, Brander",Fdrift,
+Twain,1874,"Meynell, Alice",Fdrift,
+Twain,1874,"Morley, John",Fdrift,0.00486796078554182
+Twain,1874,"Muir, John",Fdrift,
+Twain,1874,"Repplier, Agnes",Fdrift,
+Twain,1874,"Roosevelt, Theodore",Fdrift,
+Twain,1874,"Saintsbury, George",Fdrift,
+Twain,1874,"Stephen, Leslie",Fdrift,
+Twain,1874,"Twain, Mark",Fdrift,0.0054471408252321305
