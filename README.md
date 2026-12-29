@@ -1,13 +1,25 @@
 # Fixed-window syntactic genomes separate editorial punctuation and oral dictation from cross-carrier conservation across two millennia
 
 **Chenchen Wang** · University of Chinese Academy of Sciences, Beijing 100049, China  
-[ORCID](https://orcid.org/0009-0005-4884-3861) · wangchengzhi22@mails.ucas.ac.cn · [Replication v1.0.0](https://github.com/chengqing198-lang/carrier-syntactic-genomes-replication)
+[ORCID](https://orcid.org/0009-0005-4884-3861) · wangchengzhi22@mails.ucas.ac.cn · [Replication v1.1.0](https://github.com/chengqing198-lang/carrier-syntactic-genomes-replication)
 
 How much can the same book change when an editor moves the stops? Across 21 English edition pairs, fixed windows and spelling normalization reduced mean Jensen–Shannon divergence by **0.00526 nats**. In 22 Chinese comparisons the reduction was **65.84%**. Fifteen involved the *Laozi*. Giving each of seven families equal weight reduced the estimate to **0.02190 nats** (p = 0.15625).
 
 同一部书换了标点，句长和语法分布会改变多少？本研究把英文每 64 个词、中文每 96 个汉字划为一个窗口，比较相邻语法类别的分布。中文的 22 组比较中有 15 组涉及《老子》。按文本家族等权计算后，差异缩小，证据也随之减弱。亨利·詹姆斯开始口述后，考虑作者各自趋势的模型估计其句长相对十位同行增加了 11.21 词。单一个案无法确定口述的普遍因果效应。
 
-Companion Paper 1 · 姊妹论文一 [Literary syntactic genomes](https://doi.org/10.5281/zenodo.25738555)
+Companion Paper 1 · 姊妹论文一 [Literary syntactic genomes](https://doi.org/10.5281/zenodo.25738554)
+
+## Quantitative linguistics · v1.1.0
+
+[Preprint](https://doi.org/10.5281/zenodo.25751816) · [Software](https://doi.org/10.5281/zenodo.25752072) · [Companion paper](https://doi.org/10.5281/zenodo.25738554)
+
+At K = 39, masked pan-chronic states show 34.65% lower divergence in English pairs after fixed windows and spelling normalization. Fixed windows reduce divergence by 64.93% in Chinese pairs and by 39.58% with equal family weights (p = 0.391). Seven of seven representatives retrieve their counterpart at K = 39 (assignment p = 1/5,040). The fixed-window counts at K = 24 and 48 are six of seven.
+
+Fixed windows keep Köhler motifs invariant to inserted stops across 26,360,539 units. Chinese LS-motif divergence falls by 44.14%. Across 671 clusters, masked states and motifs reduce mean negative log loss relative to the scalar model by 1.209 [1.114, 1.305] and 0.254 [0.165, 0.345] nats. The genome improves on motifs by 1.011 [0.936, 1.086] nats.
+
+The paired CSV identifies English books (P1A) and Chinese passages (P2A). Compare marks with ortho for English and fixed for Chinese. LS averages L and S divergences. The verifier recomputes reductions, enumerates assignments and checks every insertion measurement. In the Laozi contrasts B denotes Guodian bamboo, S Mawangdui silk and R the Wang Bi received text.
+
+Run `python -B scripts/verify_ql_v1_1.py` for these checks alone. Each row of the held-out table gives cluster mean losses for scalar, motifs, genome, fused and unsup. Positive gains equal baseline loss minus candidate loss. The verifier resamples the five columns together 10,000 times (seed 20261229) and reports percentile 95% intervals. It checks recorded fold drift and distinct training-set counts. It does not retrain the masked codebooks. The full verification command runs these checks alongside the original analyses.
 
 ## Offline reproduction / 离线复现
 
@@ -83,7 +95,7 @@ All paths below are relative to [data](data/). Join realizations by `key`. A clu
 
 ## Rights and provenance / 权利与来源
 
-The inventory credits EEBO-TCP, Project Gutenberg, Chinese Wikisource, arXiv and journal repositories. Source URLs, revisions and hashes identify the records. The MIT license covers the software. The separate preprint carries CC BY 4.0. Third-party material retains its own terms.
+The inventory credits EEBO-TCP, Project Gutenberg, the Wikimedia Chinese digital library, arXiv and journal repositories. Source URLs, relative Chinese library paths, revision IDs and hashes identify the records. The MIT license covers the software. The separate preprint carries CC BY 4.0. Third-party material retains its own terms.
 
 Replication starts from derived profiles, aligned-pair distances, family matrices and digital differences. Mirror summaries and per-witness perturbations are supplied measurements. The tests use synthetic examples for the tokenizer. The certified screen records zero intersections with 354 literary and 102,245 scientific records on the listed keys. It cannot exclude unrecorded aliases or shared excerpts.
 
