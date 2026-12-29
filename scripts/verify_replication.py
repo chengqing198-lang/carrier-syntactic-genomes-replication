@@ -173,6 +173,8 @@ def estimates(folder):
 
 
 def main():
+    import verify_ql_v1_1
+    verify_ql_v1_1.main()
     if not __debug__:
         raise RuntimeError("Verification requires Python without optimization")
     count = checksums()
