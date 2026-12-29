@@ -1,0 +1,39 @@
+{
+  "inputs": {
+    "Edition_inventory.csv": [
+      354,
+      "1a45cdea56253e503a54273be1a5b23dcb4c1764baaffcd22e01ca71267ba599"
+    ],
+    "index.jsonl.gz": [
+      100824,
+      "f6ab6e082fc198dbc9d42f02c45915303bed52f81d4d93f656f9ca9f43acc05f"
+    ],
+    "fulltext_arxiv_pmc_pairs.jsonl.gz": [
+      281,
+      "b3731cee245192175ccb8456ac5af94e6fdcdf66743a83932b0f31546ffba6ff"
+    ],
+    "common_journal_biorxiv_pmc_panel.jsonl.gz": [
+      1140,
+      "46696c6cfbedf7fb7ebe85bf809862a10f715027620b3ce407b565d81814a44f"
+    ]
+  },
+  "n_lit": 354,
+  "n_papers": 102245,
+  "unique_paper_keys": 203022,
+  "candidate_paper_keys": 562,
+  "witnesses": 940,
+  "intersection": {
+    "literary_ids": [],
+    "literary_titles": [],
+    "body_hash": [],
+    "paper_ids_dois_pre": []
+  },
+  "counts": {
+    "literary_ids": 0,
+    "literary_titles": 0,
+    "body_hash": 0,
+    "paper_ids_dois_pre": 0
+  },
+  "manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b",
+  "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified."
+}

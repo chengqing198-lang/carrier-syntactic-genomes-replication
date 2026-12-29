@@ -1,0 +1,52 @@
+{
+  "classes": [
+    "E1",
+    "E2",
+    "E3",
+    "Early",
+    "Journal",
+    "Long",
+    "PG1",
+    "PG2",
+    "PG3",
+    "Reset",
+    "Short",
+    "TeX",
+    "Z1",
+    "Z2",
+    "Z3",
+    "Z4a",
+    "Z4b",
+    "career"
+  ],
+  "clusters": 671,
+  "hashes": [
+    "87a20e1d869acb039f6ef0745399c13be2be9490b0ccd8fed8ae5b60a70e96d8",
+    "87a20e1d869acb039f6ef0745399c13be2be9490b0ccd8fed8ae5b60a70e96d8"
+  ],
+  "decision_drift": 0,
+  "probability_drift": 0,
+  "inner_folds": 4,
+  "temperatures": [
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.8,
+    1.6,
+    3.2
+  ],
+  "models": [
+    0.05,
+    0.5,
+    5.0,
+    "equal",
+    "sent_len_mean",
+    "punct",
+    "slots4_6",
+    "slots19_20",
+    "slots11_13"
+  ],
+  "bootstrap": 10000
+}
