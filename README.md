@@ -3,6 +3,12 @@
 **Chenchen Wang** · University of Chinese Academy of Sciences, Beijing 100049, China  
 [ORCID](https://orcid.org/0009-0005-4884-3861) · wangchengzhi22@mails.ucas.ac.cn · [Replication v1.1.0](https://github.com/chengqing198-lang/carrier-syntactic-genomes-replication)
 
+![Graphical Abstract — Carriers, Editorial Stops, and Oral Dictation](assets/graphical_abstract.jpg)
+
+| Two-Millennia Series Overview | 中文科普一图读懂 |
+| :---: | :---: |
+| [![Syntactic Genomes Across Two Millennia](assets/two_millennia_overview.jpg)](assets/two_millennia_overview.jpg) | [![给两千年文本测序：句法基因组揭示了什么？](assets/chinese_summary_card.jpg)](assets/chinese_summary_card.jpg) |
+
 How much can the same book change when an editor moves the stops? Across 21 English edition pairs, fixed windows and spelling normalization reduced mean Jensen–Shannon divergence by **0.00526 nats**. In 22 Chinese comparisons the reduction was **65.84%**. Fifteen involved the *Laozi*. Giving each of seven families equal weight reduced the estimate to **0.02190 nats** (p = 0.15625).
 
 同一部书换了标点，句长和语法分布会改变多少？本研究把英文每 64 个词、中文每 96 个汉字划为一个窗口，比较相邻语法类别的分布。中文的 22 组比较中有 15 组涉及《老子》。按文本家族等权计算后，差异缩小，证据也随之减弱。亨利·詹姆斯开始口述后，考虑作者各自趋势的模型估计其句长相对十位同行增加了 11.21 词。单一个案无法确定口述的普遍因果效应。
