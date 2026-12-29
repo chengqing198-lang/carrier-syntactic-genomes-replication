@@ -34,6 +34,7 @@
     "body_hash": 0,
     "paper_ids_dois_pre": 0
   },
-  "manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b",
-  "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified."
+  "manifest_sha256": "acb962f1f737576df4801877fb9392d870944256be05d8ed9af10bc0cd16c4c0",
+  "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified.",
+  "original_manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b"
 }

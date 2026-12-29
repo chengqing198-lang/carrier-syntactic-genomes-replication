@@ -73,8 +73,9 @@
       "body_hash": 0,
       "paper_ids_dois_pre": 0
     },
-    "manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b",
-    "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified."
+    "manifest_sha256": "acb962f1f737576df4801877fb9392d870944256be05d8ed9af10bc0cd16c4c0",
+    "method": "Casefold DOI/PMC/pre. OpenCC t2s and punctuation-folded title, ID and root title comparisons, exact cleaned SHA256. Other titles, excerpts and unrecorded aliases are not certified.",
+    "original_manifest_sha256": "93d635fa0a5594afba521697098ace21cfec99409dcbc4601bf52c02815ee46b"
   },
   "loaco": {
     "classes": [
@@ -1916,8 +1917,11 @@
     "Source_rights_screened_subset.csv": "5a46c0470d68c3e35d3117a5d288be31fa890613ca66b047ab9de519474242fc",
     "tcp_telemetry.csv": "6f80abd901718e2b19a3ab02a4c08339f334049d6c09bdc78a6b92a36d3116d9",
     "variance.csv": "4e5319030aa3bf319d779e19c6046939c3e173523830b1679ca06be28ac1ae05",
-    "Witness_inventory.csv": "4817bf1a1f126db922673e0b5663caa7869fd3bf1b9c134b4fa615659d1b52a3",
-    "witness_metrics.csv": "3c24f30b523e1b129b86f7455b9da5d07711054c40e2b783a985149c9edb20cc"
+    "Witness_inventory.csv": "4a2940feddc4533f3b586dcaa939eb2157835e41ae65149682709533e25b606a",
+    "witness_metrics.csv": "3c24f30b523e1b129b86f7455b9da5d07711054c40e2b783a985149c9edb20cc",
+    "ql_carrier_summary.json": "eec09fd067fe88f21fa7caff8bcffa7323e535e39663b4184ab0533a89be62a5",
+    "ql_carrier_unsupervised_and_motifs.csv": "a8cb0571f957630b55a9f5435729d696df6bc0795d378d1ef7e3472b5abd264a",
+    "ql_held_out_losses_carrier.csv": "2e643b35c24443e9a4fd3167527b5ae3f7a7268950925bfdd1a7db52a9ffb1a6"
   },
   "figures": {
     "Fig1_Print_Typesetting_and_CrossCarrier_Pairs.pdf": "d239479436ade094e28431b1e70c9a7d0399543f48634b6c64b78f59d901817f",
