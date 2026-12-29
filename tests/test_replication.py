@@ -10,6 +10,10 @@ import verify_replication
 
 
 class Replication(unittest.TestCase):
+    def test_ql(self):
+        import verify_ql_v1_1
+        verify_ql_v1_1.main()
+
     def test_full_replay(self):
         verify_replication.main()
 
